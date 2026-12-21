@@ -1,6 +1,6 @@
 # SweetWhisk 
 
-**Taste Joy in Every Slice** — A responsive custom cake bakery website designed and developed by **Momina Farooq**, showcasing handcrafted cakes for birthdays, milestones, and special celebrations with direct WhatsApp ordering.
+**Taste Joy in Every Slice** — It is A responsive custom cake bakery website , showcasing handcrafted cakes for birthdays, milestones, and special celebrations with direct WhatsApp ordering.
 
 🔗 **Live Demo:** [https://mominaweb-design.github.io/bakeryweb/](https://mominaweb-design.github.io/bakeryweb/)
 
