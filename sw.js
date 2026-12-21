@@ -1,0 +1,5 @@
+const C='sweetwhisk-v1',F=["./", "logo.jpg", "manifest.webmanifest", "icon-192.png", "cakes/bear-cub.jpg", "cakes/bento-blooms.jpg", "cakes/brownie-box.jpg", "cakes/burgundy-bow.jpg", "cakes/celebration-box.jpg", "cakes/chocolate-fudge.jpg", "cakes/chocolate-mousse.jpg", "cakes/into-the-blue.jpg", "cakes/lavender-blooms.jpg", "cakes/midnight-wave.jpg", "cakes/party-bunny.jpg", "cakes/pearl-bow.jpg", "cakes/pistachio-petal.jpg", "cakes/raffaello-heart.jpg", "cakes/raspberry-ribbon.jpg", "cakes/smash-heart.jpg", "cakes/strawberry-love-box.jpg", "cakes/sunset-half-moon.jpg", "cakes/ten-years.jpg", "cakes/twenty-one.jpg", "cakes/valentine-box.jpg"];
+self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(F)))});
+self.addEventListener('activate',e=>e.waitUntil(clients.claim()));
+self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET'||new URL(r.url).origin!==location.origin)return;
+e.respondWith(fetch(r).then(x=>{if(x.ok){const y=x.clone();e.waitUntil(caches.open(C).then(c=>c.put(r,y)))}return x}).catch(()=>caches.match(r,{ignoreSearch:true})))});
